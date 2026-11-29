@@ -4,6 +4,7 @@ publishDate: 2026-10-31 00:00:00
 icon: "@assets/icons/diary.png"
 description: A self-hosted, git-native whiteboard for collaborative planning
 demo: https://tack.social
+featured: 4
 repo: ascorbic/tack
 tags:
   - TypeScript
