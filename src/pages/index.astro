@@ -18,28 +18,27 @@ const projects = await getProjects();
 >
   <Window title="Matt Kane" close="/desktop">
     <h1>
-      <PixelImg src={home.src} width={28} height={25} alt="" /> Matt's home stack
+      <PixelImg src={home.src} width={28} height={25} alt="" /> Matt's home
+      stack
       <PixelImg src={home.src} width={28} height={25} alt="" />
     </h1>
     <p>
-      I build tools to help people create better websites. Read <a href="/about"
-        >about me</a
-      >, or find me on <a href="https://github.com/ascorbic">GitHub</a> or <a
-        href="https://bsky.app/profile/mk.gg">Bluesky</a
-      >.
+      I build tools to help people create better websites. Read{" "}
+      <a href="/about">about me</a>, see{" "}
+      <a href="https://talks.mk.gg">my talks</a>, or find me on{" "}
+      <a href="https://github.com/ascorbic">GitHub</a> or{" "}
+      <a href="https://bsky.app/profile/mk.gg">Bluesky</a>.
     </p>
 
     <h2>Projects</h2>
     <IconGrid>
-      {
-        projects.map((project) => (
-          <Button
-            title={project.data.title}
-            icon={project.data.icon?.src ?? stack.src}
-            link={`/projects/${project.id}`}
-          />
-        ))
-      }
+      {projects.map((project) => (
+        <Button
+          title={project.data.title}
+          icon={project.data.icon?.src ?? stack.src}
+          link={`/projects/${project.id}`}
+        />
+      ))}
       <Button title="HyperSite" icon={stack.src} link="/hypersite" />
       <Button title="Talks" icon={charts.src} link="https://talks.mk.gg" />
     </IconGrid>
